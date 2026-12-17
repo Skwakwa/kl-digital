@@ -1,0 +1,200 @@
+<!-- KL DIGITAL UPGRADE: add this stylesheet after your two existing stylesheets:
+<link rel="stylesheet" href="/assets/kl-upgrade.css">
+-->
+
+<!-- 1. Add these two links inside #mainNav, after Services -->
+<a href="#packages">Packages</a>
+<a href="#faq">FAQ</a>
+
+<!-- 2. Insert the packages section after the closing </section> for #services -->
+<section class="kl-section" id="packages">
+  <div class="kl-section-head">
+    <div class="kl-eyebrow">Ways to work together</div>
+    <h2>Choose the right starting point.</h2>
+    <p>Every project is scoped around your goals. These are service starting points, not fixed-price promises. Request a quote for a written scope and price.</p>
+  </div>
+  <div class="kl-grid">
+    <article class="kl-package">
+      <span class="kl-label">Online presence</span>
+      <h3>Launch Website</h3>
+      <p>A focused website for a small business that needs a clear, professional place online.</p>
+      <ul>
+        <li>Responsive page layout</li>
+        <li>Business information and services</li>
+        <li>Contact and enquiry links</li>
+        <li>Basic on-page SEO setup</li>
+      </ul>
+      <p class="kl-quote">Custom quote</p>
+      <a class="kl-text-link" href="#enquiry" data-service-choice="Website development">Request a website quote →</a>
+    </article>
+    <article class="kl-package">
+      <span class="kl-label">Customer experience</span>
+      <h3>Business Website</h3>
+      <p>A broader website for a business that needs multiple pages and clearer customer journeys.</p>
+      <ul>
+        <li>Multi-page website structure</li>
+        <li>Services or product information</li>
+        <li>WhatsApp and enquiry pathways</li>
+        <li>Mobile and browser testing</li>
+      </ul>
+      <p class="kl-quote">Custom quote</p>
+      <a class="kl-text-link" href="#enquiry" data-service-choice="Website development">Discuss your website →</a>
+    </article>
+    <article class="kl-package">
+      <span class="kl-label">Tailored solution</span>
+      <h3>Custom Digital Solution</h3>
+      <p>For a specific workflow, automation idea or digital tool that needs planning before development.</p>
+      <ul>
+        <li>Requirements discussion</li>
+        <li>Solution and feature planning</li>
+        <li>Prototype or implementation scope</li>
+        <li>Agreed handover and support</li>
+      </ul>
+      <p class="kl-quote">Scoped to your project</p>
+      <a class="kl-text-link" href="#enquiry" data-service-choice="AI and digital automation">Discuss an idea →</a>
+    </article>
+  </div>
+  <p class="kl-note" style="text-align:center;margin-top:1.2rem;">Final deliverables, costs, timelines, hosting and ongoing support are confirmed in writing before work begins.</p>
+</section>
+
+<!-- 3. Replace the empty .portfolio-grid inside #portfolio with these cards.
+     They are clearly described as demonstrations/service examples, not client-result claims. -->
+<div class="portfolio-grid kl-grid">
+  <article class="kl-work-card">
+    <div class="kl-work-visual" aria-hidden="true">🤖</div>
+    <span class="kl-label">Interactive demonstration</span>
+    <h3>AI Business Demonstrations</h3>
+    <p>Browser-based examples showing how conversational assistants may support customer questions across selected business types.</p>
+    <a class="kl-text-link" href="/demos/index.html">Explore the demos →</a>
+  </article>
+  <article class="kl-work-card">
+    <div class="kl-work-visual" aria-hidden="true">▦</div>
+    <span class="kl-label">Service example</span>
+    <h3>Custom QR Codes</h3>
+    <p>A practical way to connect printed materials with a website, WhatsApp, a digital menu or another online destination.</p>
+    <a class="kl-text-link" href="/services/qr-code.html">View the QR service →</a>
+  </article>
+  <article class="kl-work-card">
+    <div class="kl-work-visual" aria-hidden="true">⌘</div>
+    <span class="kl-label">Project collection</span>
+    <h3>More KL Digital Work</h3>
+    <p>Browse the wider portfolio for project listings and additional examples. Client projects should be labelled as such only where permission and details are confirmed.</p>
+    <a class="kl-text-link" href="/portfolio.html">View portfolio page →</a>
+  </article>
+</div>
+
+<!-- 4. Insert these sections before the existing contact / call-to-action section. -->
+<section class="kl-section" id="enquiry">
+  <div class="kl-form-layout">
+    <div class="kl-form-copy">
+      <div class="kl-eyebrow">Project enquiry</div>
+      <h2>Tell us what you want to build.</h2>
+      <p>Share a few details about your business and what you need. The form prepares a WhatsApp message so you can review it before sending.</p>
+      <div class="kl-contact-points">
+        <a href="https://wa.me/27658772518" target="_blank" rel="noopener noreferrer">WhatsApp: +27 65 877 2518</a>
+        <a href="mailto:kldigital.active@gmail.com">kldigital.active@gmail.com</a>
+        <span>Polokwane, Limpopo · Working with businesses across South Africa</span>
+      </div>
+    </div>
+    <div class="kl-form-panel">
+      <form data-kl-enquiry-form>
+        <div class="kl-form-grid">
+          <div class="kl-field">
+            <label for="kl-name">Your name *</label>
+            <input id="kl-name" name="name" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="kl-field">
+            <label for="kl-business">Business / organisation</label>
+            <input id="kl-business" name="business" autocomplete="organization" maxlength="100">
+          </div>
+          <div class="kl-field">
+            <label for="kl-email">Email address</label>
+            <input id="kl-email" name="email" type="email" autocomplete="email" maxlength="120">
+          </div>
+          <div class="kl-field">
+            <label for="kl-phone">WhatsApp / phone</label>
+            <input id="kl-phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+          </div>
+          <div class="kl-field">
+            <label for="kl-service">What do you need? *</label>
+            <select id="kl-service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Website development</option>
+              <option>AI and digital automation</option>
+              <option>Dashboard analytics</option>
+              <option>Custom QR codes</option>
+              <option>Graphic design</option>
+              <option>Computer and laptop support</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="kl-field">
+            <label for="kl-budget">Budget range (optional)</label>
+            <select id="kl-budget" name="budget">
+              <option value="">Not decided yet</option>
+              <option>Under R1,000</option>
+              <option>R1,000 – R3,000</option>
+              <option>R3,000 – R7,500</option>
+              <option>R7,500 – R15,000</option>
+              <option>R15,000+</option>
+              <option>Prefer to discuss</option>
+            </select>
+          </div>
+          <div class="kl-field kl-field-full">
+            <label for="kl-details">Tell us about the project *</label>
+            <textarea id="kl-details" name="details" required minlength="10" maxlength="1500" placeholder="What does your business do, what would you like built, and what problem should it solve?"></textarea>
+          </div>
+        </div>
+        <label class="kl-consent">
+          <input type="checkbox" required>
+          <span>I understand that this form opens WhatsApp with the details above. I can review the message and choose whether to send it. See the <a href="/privacy.html">privacy notice</a>.</span>
+        </label>
+        <button class="btn btn-primary" type="submit">Continue to WhatsApp</button>
+        <p class="kl-form-status" data-kl-form-status role="status" aria-live="polite"></p>
+        <p class="kl-note">Please do not include passwords, payment-card details or other sensitive information.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="kl-section kl-faq" id="faq">
+  <div class="kl-section-head">
+    <div class="kl-eyebrow">Frequently asked questions</div>
+    <h2>Good questions. Clear answers.</h2>
+    <p>A few things to know before starting a project with KL Digital.</p>
+  </div>
+  <div class="kl-faq-list">
+    <details>
+      <summary>How much does a website cost?</summary>
+      <p>Pricing depends on the number of pages, features, content, integrations and any ongoing services required. Share your requirements and KL Digital can prepare a project-specific quote before work begins.</p>
+    </details>
+    <details>
+      <summary>How long will my project take?</summary>
+      <p>Timing depends on the agreed scope, content readiness, feedback and technical requirements. A realistic timeline will be included in the written proposal rather than guessed upfront.</p>
+    </details>
+    <details>
+      <summary>Do you work with businesses outside Polokwane?</summary>
+      <p>KL Digital is based in Polokwane, Limpopo and can discuss projects with businesses elsewhere in South Africa remotely.</p>
+    </details>
+    <details>
+      <summary>Can I see an example before deciding?</summary>
+      <p>Yes. Explore the interactive demonstrations and service examples linked in the portfolio section. Demonstrations are examples of possible functionality, not a promise that every feature is included in every project.</p>
+    </details>
+    <details>
+      <summary>Do you provide hosting and maintenance?</summary>
+      <p>Hosting, domain registration, updates and ongoing maintenance depend on the project agreement. These items and any third-party costs should be listed separately in your quote.</p>
+    </details>
+    <details>
+      <summary>How does an AI assistant work for my business?</summary>
+      <p>An assistant can be configured around approved business information and a defined task, such as answering common questions. The right design depends on your workflow, accuracy needs, privacy requirements and any external services involved.</p>
+    </details>
+    <details>
+      <summary>When do I pay?</summary>
+      <p>Payment stages and any deposit are agreed in writing before development starts. Do not pay based only on a chat message; make sure you have a clear scope, price and payment terms.</p>
+    </details>
+  </div>
+</section>
+
+<!-- 5. Add this external script just before </body>, after your existing inline script:
+<script src="/assets/kl-upgrade.js" defer></script>
+-->
