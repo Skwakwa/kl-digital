@@ -1,0 +1,1111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>KL Digital | Web Development & AI Automation in South Africa</title>
+
+  <meta name="description" content="KL Digital helps South African businesses grow through professional website development, AI automation and practical digital solutions. Based in Polokwane, Limpopo.">
+
+  <meta name="keywords" content="web development Polokwane, website design Limpopo, AI automation South Africa, digital solutions, KL Digital">
+
+  <meta name="author" content="KL Digital">
+  <meta name="theme-color" content="#080b16">
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="canonical" href="https://www.kldigital.co.za/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.kldigital.co.za/">
+  <meta property="og:title" content="KL Digital | Technology That Moves Business Forward">
+  <meta property="og:description" content="Professional websites, AI automation and practical digital solutions for businesses across South Africa.">
+  <meta property="og:image" content="https://www.kldigital.co.za/og-image.jpg">
+  <meta property="og:locale" content="en_ZA">
+  <meta property="og:site_name" content="KL Digital">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KL Digital | Digital Solutions for Modern Businesses">
+  <meta name="twitter:description" content="Web development, AI automation and digital innovation for South African businesses.">
+  <meta name="twitter:image" content="https://www.kldigital.co.za/og-image.jpg">
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "KL Digital",
+    "url": "https://www.kldigital.co.za/",
+    "telephone": "+27658772518",
+    "email": "kldigital.active@gmail.com",
+    "description": "Website development, AI automation and practical digital solutions for businesses in South Africa.",
+    "founder": { "@type": "Person", "name": "Kwena Mokoti" },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Polokwane",
+      "addressRegion": "Limpopo",
+      "addressCountry": "ZA"
+    },
+    "areaServed": { "@type": "Country", "name": "South Africa" },
+    "sameAs": ["https://www.linkedin.com/in/kwenamokoti", "https://wa.me/27658772518"]
+  }
+  </script>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/index.css">
+
+
+  <style>
+    :root {
+      --kl-bg: #080b16;
+      --kl-surface: rgba(18, 24, 42, .82);
+      --kl-surface-2: #111a2d;
+      --kl-text: #f4f7ff;
+      --kl-muted: #aab5ca;
+      --kl-accent: #8b9cff;
+      --kl-accent-2: #6ee7d8;
+      --kl-border: rgba(190, 204, 238, .15);
+      --kl-radius: 20px;
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+    body { color: var(--kl-text); }
+    #header {
+      position: sticky; top: 0; z-index: 1000;
+      backdrop-filter: blur(18px);
+      background: rgba(8, 11, 22, .88);
+      border-bottom: 1px solid var(--kl-border);
+    }
+    #mainNav a { transition: color .2s ease, opacity .2s ease; }
+    #mainNav a:hover, #mainNav a:focus-visible { color: var(--kl-accent-2); }
+    section { scroll-margin-top: 100px; }
+    .hero { padding-top: clamp(4rem, 9vw, 8rem); padding-bottom: clamp(4rem, 8vw, 7rem); }
+    .hero h1 { max-width: 900px; line-height: 1.08; letter-spacing: -.045em; }
+    .hero-content > p, .section-description, .demo-banner p, .cta-section > p {
+      color: var(--kl-muted); line-height: 1.8; max-width: 760px;
+    }
+    .btn { border-radius: 999px; transition: transform .2s ease, opacity .2s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .service-card, .process-step, .testimonial-card, .kl-work-card,
+    .kl-faq-item, .kl-enquiry {
+      border: 1px solid var(--kl-border);
+      border-radius: var(--kl-radius);
+      background: var(--kl-surface);
+      box-shadow: 0 18px 50px rgba(0,0,0,.14);
+    }
+    .service-card, .process-step, .testimonial-card, .kl-work-card { padding: 1.6rem; }
+    .service-card h3, .process-step h3, .kl-work-card h3 { color: var(--kl-text); }
+    .service-card p, .process-step p, .testimonial-text { color: var(--kl-muted); line-height: 1.75; }
+    .portfolio-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem; margin-top: 2rem;
+    }
+    .kl-work-card { display: flex; flex-direction: column; gap: .8rem; min-height: 250px; }
+    .kl-work-card .kl-work-tag {
+      display: inline-flex; width: fit-content; padding: .35rem .7rem;
+      border: 1px solid var(--kl-border); border-radius: 999px;
+      color: var(--kl-accent-2); font-size: .78rem; letter-spacing: .04em;
+    }
+    .kl-work-card p { color: var(--kl-muted); line-height: 1.7; margin: 0; }
+    .kl-work-card a { margin-top: auto; color: var(--kl-accent-2); font-weight: 600; text-decoration: none; }
+    .kl-work-card a:hover { text-decoration: underline; }
+    .kl-faq { max-width: 900px; margin: 0 auto; }
+    .kl-faq-list { display: grid; gap: .85rem; margin-top: 2rem; }
+    .kl-faq-item { padding: 1.15rem 1.3rem; }
+    .kl-faq-item summary { cursor: pointer; font-weight: 650; color: var(--kl-text); }
+    .kl-faq-item p { color: var(--kl-muted); line-height: 1.75; margin: .8rem 0 .1rem; }
+    .kl-enquiry {
+      max-width: 850px; margin: 2.2rem auto 0; padding: clamp(1.2rem, 3vw, 2rem);
+      text-align: left;
+    }
+    .kl-enquiry h3 { margin-top: 0; }
+    .kl-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .kl-field { display: grid; gap: .45rem; margin-bottom: 1rem; }
+    .kl-field label { color: var(--kl-text); font-size: .92rem; font-weight: 600; }
+    .kl-field input, .kl-field select, .kl-field textarea {
+      width: 100%; box-sizing: border-box; padding: .9rem 1rem;
+      color: var(--kl-text); background: rgba(5, 9, 20, .72);
+      border: 1px solid var(--kl-border); border-radius: 12px;
+      font: inherit; outline: none;
+    }
+    .kl-field input:focus, .kl-field select:focus, .kl-field textarea:focus {
+      border-color: var(--kl-accent); box-shadow: 0 0 0 3px rgba(139,156,255,.15);
+    }
+    .kl-field textarea { min-height: 125px; resize: vertical; }
+    .kl-form-note { color: var(--kl-muted); font-size: .86rem; line-height: 1.6; }
+    .kl-enquiry button { border: 0; cursor: pointer; font: inherit; }
+    .kl-enquiry button:focus-visible, a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--kl-accent-2); outline-offset: 3px;
+    }
+    footer { border-top: 1px solid var(--kl-border); }
+    @media (max-width: 850px) {
+      .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      #about > div { grid-template-columns: 1fr !important; }
+    }
+    @media (max-width: 600px) {
+      .portfolio-grid, .kl-form-grid { grid-template-columns: 1fr; }
+      .hero { padding-left: 1rem; padding-right: 1rem; }
+      .kl-work-card { min-height: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+
+    /* Minimal refinement layer: retain the existing layout and functionality. */
+    :root {
+      --kl-bg: #090d18;
+      --kl-surface: #101827;
+      --kl-surface-2: #131e30;
+      --kl-text: #f5f7fb;
+      --kl-muted: #aab4c4;
+      --kl-accent: #9aa9ff;
+      --kl-accent-2: #77dfd0;
+      --kl-border: rgba(190, 204, 238, .13);
+      --kl-radius: 16px;
+    }
+    .particles, .mesh-gradient { opacity: .22; }
+    .service-card, .process-step, .testimonial-card, .kl-work-card,
+    .kl-faq-item, .kl-enquiry { box-shadow: none; }
+    .service-card, .process-step, .testimonial-card, .kl-work-card,
+    .kl-faq-item, .kl-enquiry { border-radius: 16px; }
+    .section-header h2, #about > h2 { letter-spacing: -.025em; }
+    .btn { box-shadow: none; }
+    .mobile-menu { cursor: pointer; }
+    .footer-links a, #mainNav a { text-underline-offset: 4px; }
+    @media (max-width: 600px) {
+      #mainNav { max-height: calc(100vh - 80px); overflow-y: auto; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/kl-theme.css">
+
+</head>
+
+<body>
+
+<!-- Background -->
+<div class="bg-gradient"></div>
+<div class="mesh-gradient"></div>
+
+<div class="particles">
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+  <div class="particle"></div>
+</div>
+
+
+<!-- HEADER -->
+<header id="header">
+
+  <div class="logo-container">
+    <div class="logo-icon">KL</div>
+    <div class="logo-text">KL DIGITAL</div>
+  </div>
+
+  <nav id="mainNav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#process">Our Process</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="cta-header">Let's Talk</a>
+  </nav>
+
+  <button class="mobile-menu" type="button" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-controls="mainNav" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+  <div class="hero-badge">
+    <div class="badge-icon">✨</div>
+    <span>Digital Innovation | Polokwane, South Africa</span>
+  </div>
+
+  <div class="hero-content">
+
+    <h1>
+      We build digital solutions
+      <span>that move businesses forward.</span>
+    </h1>
+
+    <p>
+      Your business deserves more than just an online presence.
+      It deserves technology that works.
+
+      KL Digital creates professional websites, intelligent
+      automation and practical digital solutions that help
+      businesses connect with customers, simplify operations
+      and embrace new opportunities.
+    </p>
+
+    <div class="hero-buttons">
+
+      <a href="#services" class="btn btn-primary">
+        <span>Explore Our Services</span>
+      </a>
+
+      <a href="/demos/index.html" class="btn btn-secondary">
+        <span>Experience AI Demos</span>
+      </a>
+
+    </div>
+
+    <div class="stat-item">
+      <span class="stat-number">Local</span>
+      <span class="stat-label">Based in Polokwane, Limpopo</span>
+    </div>
+
+    <div class="stat-item">
+      <span class="stat-number">Digital</span>
+      <span class="stat-label">Solutions for Modern Business</span>
+    </div>
+
+  </div>
+
+  <div class="hero-icons">
+    <div class="hero-icon">🤖</div>
+    <div class="hero-icon">💻</div>
+    <div class="hero-icon">🚀</div>
+    <div class="hero-icon">⚡</div>
+  </div>
+
+</section>
+
+
+<!-- DEMONSTRATION BANNER -->
+<section class="demo-banner">
+
+  <h2>Don't Just Hear About It. Experience It.</h2>
+
+  <p>
+    Technology makes more sense when you can see it in action.
+    Explore our interactive AI demonstrations and discover
+    how intelligent automation can support businesses in
+    restaurants, retail, education, hospitality and more.
+
+    Experience the possibilities before deciding what your
+    business needs.
+  </p>
+
+  <a href="/demos/index.html" class="btn btn-primary">
+    Explore Interactive Demos →
+  </a>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+  <h2>Technology With Purpose. Innovation With Impact.</h2>
+
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+
+    <div>
+      <img
+        src="assets/kwena-photo.webp"
+        alt="Kwena Mokoti, founder of KL Digital"
+        loading="lazy"
+        style="border-radius: 20px; width: 100%;"
+      >
+    </div>
+
+    <div>
+
+      <h3>Meet the Founder</h3>
+
+      <p>
+        KL Digital is a technology-driven digital services
+        business founded by Kwena Mokoti in Polokwane, Limpopo.
+
+        We believe that access to effective digital technology
+        should not be limited to large corporations.
+
+        Small and growing businesses deserve the opportunity
+        to establish a strong online presence, improve customer
+        experiences and embrace modern technology.
+
+        Our focus is on building practical digital solutions
+        that address real business needs — from professional
+        websites and AI-powered automation to custom digital tools.
+
+        We approach every project with curiosity, creativity
+        and a commitment to building solutions that serve
+        a genuine purpose.
+      </p>
+
+      <ul>
+        <li>✓ Based in Polokwane, Limpopo</li>
+        <li>✓ Serving businesses across South Africa</li>
+        <li>✓ Focused on practical digital innovation</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SERVICES SECTION -->
+<section id="services">
+
+  <div class="section-header">
+
+    <div class="section-badge">
+      <span>🎯</span>
+      What We Do
+    </div>
+
+    <h2>Technology That Works for You</h2>
+
+    <p class="section-description">
+      We create digital experiences and practical technology
+      solutions that help businesses build their presence,
+      connect with customers and operate more efficiently.
+    </p>
+
+  </div>
+
+
+  <!-- CORE SERVICES -->
+  <div class="service-tier">
+
+    <p class="tier-label">Core Services</p>
+
+    <div class="services-grid services-grid-core">
+
+      <!-- WEBSITE DEVELOPMENT -->
+      <div class="service-card service-card-core">
+
+        <div class="service-icon">💻</div>
+
+        <h3>Web Development</h3>
+
+        <p>
+          Modern, responsive websites designed to showcase
+          your business, build customer confidence and turn
+          online visitors into meaningful enquiries.
+
+          From business websites to custom digital experiences,
+          we bring your ideas online.
+        </p>
+
+        <a href="/services/web-development.html" class="service-link">
+          Explore Web Development
+        </a>
+
+      </div>
+
+
+      <!-- AI AUTOMATION -->
+      <div class="service-card service-card-core">
+
+        <div class="service-icon">🤖</div>
+
+        <h3>AI & Digital Automation</h3>
+
+        <p>
+          Intelligent chatbots, automated customer communication
+          and digital workflows designed to reduce repetitive
+          tasks and make everyday business operations more efficient.
+
+          Discover how AI can become part of your business.
+        </p>
+
+        <a href="/services/ai-automation.html" class="service-link">
+          Explore AI Solutions
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- SUPPORTING SERVICES -->
+  <div class="service-tier">
+
+    <p class="tier-label">Additional Digital Services</p>
+
+    <div class="services-grid services-grid-supporting">
+
+
+      <!-- DASHBOARDS -->
+      <div class="service-card service-card-support">
+
+        <div class="service-icon">📊</div>
+
+        <h3>Dashboard Analytics</h3>
+
+        <p>
+          Custom digital dashboards that organise important
+          business information and help you understand
+          performance through clear, accessible data.
+        </p>
+
+        <a href="/services/dashboard-analytics.html" class="service-link">
+          Learn More
+        </a>
+
+      </div>
+
+
+      <!-- QR CODES -->
+      <div class="service-card service-card-support">
+
+        <div class="service-icon">📱</div>
+
+        <h3>Custom QR Codes</h3>
+
+        <p>
+          Professionally designed QR codes that connect
+          customers directly to your website, WhatsApp,
+          digital menus and other important online destinations.
+        </p>
+
+        <a href="/services/qr-code.html" class="service-link">
+          Learn More
+        </a>
+
+      </div>
+
+
+      <!-- GRAPHIC DESIGN -->
+      <div class="service-card service-card-support">
+
+        <div class="service-icon">🎨</div>
+
+        <h3>Graphic Design</h3>
+
+        <p>
+          Creative visual designs including logos, promotional
+          materials, business cards and marketing graphics
+          that help your brand communicate professionally.
+        </p>
+
+        <a href="/services/graphic-design.html" class="service-link">
+          Learn More
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- TECH SUPPORT -->
+  <div class="service-tier service-tier-secondary">
+
+    <p class="tier-label">Technical Support</p>
+
+    <a href="/services/tech-support.html" class="service-card-secondary">
+
+      <span class="secondary-icon">🛠️</span>
+
+      <span class="secondary-text">
+
+        <strong>Computer & Laptop Repairs</strong>
+
+        <span>
+          Practical computer troubleshooting, software
+          installation and technical support to help
+          keep your devices working reliably.
+        </span>
+
+      </span>
+
+      <span class="secondary-arrow">→</span>
+
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- PORTFOLIO SECTION -->
+<section id="portfolio">
+
+  <div class="section-header">
+
+    <div class="section-badge">
+      <span>🏆</span>
+      Our Work
+    </div>
+
+    <h2>Ideas Turned Into Digital Experiences</h2>
+
+    <p class="section-description">
+      Explore selected projects, creative experiments and
+      digital demonstrations developed by KL Digital.
+
+      Every project represents an opportunity to explore
+      technology, experiment with ideas and solve problems.
+    </p>
+
+  </div>
+
+  <div class="portfolio-grid">
+
+    <article class="kl-work-card">
+      <span class="kl-work-tag">Website concept</span>
+      <h3>Business Websites</h3>
+      <p>A responsive website concept showing how a small business can present its services, build trust and make it easier for customers to enquire.</p>
+      <a href="/services/web-development.html">Explore web development →</a>
+    </article>
+    <article class="kl-work-card">
+      <span class="kl-work-tag">Interactive demonstration</span>
+      <h3>AI Experiences</h3>
+      <p>Explore interactive demonstrations that explain how AI assistants and automation could support common business tasks.</p>
+      <a href="/demos/index.html">View AI demonstrations →</a>
+    </article>
+    <article class="kl-work-card">
+      <span class="kl-work-tag">Digital utility</span>
+      <h3>QR & Customer Access</h3>
+      <p>A practical example of connecting printed materials to useful digital destinations such as menus, contact details and websites.</p>
+      <a href="/services/qr-code.html">Explore QR solutions →</a>
+    </article>
+  </div>
+
+  <div style="text-align: center; margin-top: 3rem;">
+
+    <a href="/portfolio.html" class="btn btn-primary">
+      <span>Explore Our Portfolio</span>
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- PROCESS SECTION -->
+<section id="process">
+
+  <div class="section-header">
+
+    <div class="section-badge">
+      <span>⚙️</span>
+      Our Approach
+    </div>
+
+    <h2>From Idea to Implementation</h2>
+
+    <p class="section-description">
+      Good digital solutions start with understanding the problem.
+      Our process focuses on clarity, collaboration and delivering
+      a solution that meets the agreed requirements.
+    </p>
+
+  </div>
+
+
+  <div class="process-steps">
+
+
+    <!-- STEP 1 -->
+    <div class="process-step">
+
+      <div class="step-number">1</div>
+
+      <h3>Discover & Plan</h3>
+
+      <p>
+        We start by understanding your business, your objectives
+        and the challenges you want to solve.
+
+        Together, we define the direction and requirements
+        of your project.
+      </p>
+
+    </div>
+
+
+    <!-- STEP 2 -->
+    <div class="process-step">
+
+      <div class="step-number">2</div>
+
+      <h3>Design & Build</h3>
+
+      <p>
+        We transform the agreed requirements into a functional
+        digital solution, focusing on usability, performance
+        and thoughtful design.
+      </p>
+
+    </div>
+
+
+    <!-- STEP 3 -->
+    <div class="process-step">
+
+      <div class="step-number">3</div>
+
+      <h3>Launch & Support</h3>
+
+      <p>
+        Once everything has been reviewed and approved,
+        we launch your solution and provide the agreed
+        support to help you move forward with confidence.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+
+  <div class="section-header">
+
+    <div class="section-badge">
+      <span>⭐</span>
+      Client Feedback
+    </div>
+
+    <h2>What People Say About Our Work</h2>
+
+    <p class="section-description">
+      Feedback from people who have experienced our
+      digital services and solutions.
+    </p>
+
+  </div>
+
+
+  <div class="testimonials-grid">
+
+
+    <!-- TESTIMONIAL 1 -->
+    <div class="testimonial-card">
+
+      <div class="stars">★★★★</div>
+
+      <p class="testimonial-text">
+        "The kota menu you made was impressive."
+      </p>
+
+      <div class="testimonial-author">
+
+        <div class="author-avatar">TK</div>
+
+        <div class="author-info">
+          <h4>Thabiso</h4>
+          <p>Kasi Kota, Mokopane</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- TESTIMONIAL 2 -->
+    <div class="testimonial-card">
+
+      <div class="stars">★★★★★</div>
+
+      <p class="testimonial-text">
+        "Saved me much time updating and installing windows11"
+      </p>
+
+      <div class="testimonial-author">
+
+        <div class="author-avatar">D</div>
+
+        <div class="author-info">
+          <h4>Dave</h4>
+          <p>Polokwane</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- FREQUENTLY ASKED QUESTIONS -->
+<section id="faq">
+  <div class="kl-faq">
+    <div class="section-header">
+      <div class="section-badge"><span>?</span> Frequently Asked Questions</div>
+      <h2>Questions Before We Start?</h2>
+      <p class="section-description">A few useful details about working with KL Digital.</p>
+    </div>
+    <div class="kl-faq-list">
+      <details class="kl-faq-item">
+        <summary>Do you only work with businesses in Polokwane?</summary>
+        <p>KL Digital is based in Polokwane, Limpopo, and can discuss suitable projects with businesses elsewhere in South Africa.</p>
+      </details>
+      <details class="kl-faq-item">
+        <summary>How much does a website or digital project cost?</summary>
+        <p>Pricing depends on the work required. Share your goals and requirements and we can discuss the scope and provide a quote before work begins.</p>
+      </details>
+      <details class="kl-faq-item">
+        <summary>Can you help if I am not sure what my business needs?</summary>
+        <p>Yes. Describe the challenge you are trying to solve. We can discuss practical options and whether a website, automation or another digital service is appropriate.</p>
+      </details>
+      <details class="kl-faq-item">
+        <summary>How do I get started?</summary>
+        <p>Use the enquiry form below or contact KL Digital directly on WhatsApp or email. Include a short description of your project so we can understand what you need.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CALL TO ACTION -->
+<section>
+
+  <div class="cta-section" id="contact">
+
+    <h2>Let's Build What's Next for Your Business.</h2>
+
+    <p>
+      Have an idea, a business challenge or a project in mind?
+
+      Let's discuss how the right digital solution can help
+      bring your vision to life.
+
+      Tell us what you're looking to achieve and let's
+      explore the possibilities together.
+    </p>
+
+    <div class="cta-buttons">
+
+      <a href="https://wa.me/27658772518"
+         class="btn btn-primary"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <span>💬 Start a Conversation</span>
+
+      </a>
+
+      <a href="mailto:kldigital.active@gmail.com"
+         class="btn btn-secondary">
+
+        <span>📧 Send Us an Email</span>
+
+      </a>
+
+    </div>
+
+
+    <form class="kl-enquiry" id="klEnquiryForm">
+      <h3>Tell Us About Your Project</h3>
+      <p class="kl-form-note">Complete this short form and WhatsApp will open with your message ready to send. Your details are not submitted to or stored by this website.</p>
+      <div class="kl-form-grid">
+        <div class="kl-field">
+          <label for="klName">Your name *</label>
+          <input id="klName" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name">
+        </div>
+        <div class="kl-field">
+          <label for="klEmail">Email address</label>
+          <input id="klEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com">
+        </div>
+      </div>
+      <div class="kl-form-grid">
+        <div class="kl-field">
+          <label for="klService">What do you need help with? *</label>
+          <select id="klService" name="service" required>
+            <option value="">Choose a service</option>
+            <option>Website development</option>
+            <option>AI and digital automation</option>
+            <option>Dashboard analytics</option>
+            <option>Custom QR codes</option>
+            <option>Graphic design</option>
+            <option>Computer and laptop support</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="kl-field">
+          <label for="klBudget">Estimated budget (optional)</label>
+          <select id="klBudget" name="budget">
+            <option value="">Prefer to discuss</option>
+            <option>Under R1,000</option>
+            <option>R1,000 – R3,000</option>
+            <option>R3,000 – R7,000</option>
+            <option>R7,000+</option>
+          </select>
+        </div>
+      </div>
+      <div class="kl-field">
+        <label for="klMessage">Briefly describe your project *</label>
+        <textarea id="klMessage" name="message" required maxlength="1500" placeholder="What would you like to build or improve?"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit"><span>Continue to WhatsApp →</span></button>
+      <p class="kl-form-note">Please do not include passwords, banking details or other sensitive information.</p>
+    </form>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="footer-content">
+
+
+    <!-- BRAND -->
+    <div class="footer-section footer-brand">
+
+      <div class="footer-logo">
+
+        <div class="footer-logo-icon">KL</div>
+
+        <div class="footer-logo-text">KL DIGITAL</div>
+
+      </div>
+
+      <p class="footer-description">
+        KL Digital is a Polokwane-based digital services
+        business delivering website development, AI automation
+        and practical digital solutions to businesses
+        across South Africa.
+      </p>
+
+      <div class="social-links">
+
+        <a href="https://www.linkedin.com/in/kwenamokoti"
+           class="social-icon"
+           aria-label="LinkedIn"
+           target="_blank"
+           rel="noopener noreferrer">💼</a>
+
+        <a href="https://wa.me/27658772518"
+           class="social-icon"
+           aria-label="WhatsApp"
+           target="_blank"
+           rel="noopener noreferrer">💬</a>
+
+        <a href="mailto:kldigital.active@gmail.com"
+           class="social-icon"
+           aria-label="Email">📧</a>
+
+      </div>
+
+    </div>
+
+
+    <!-- SERVICES LINKS -->
+    <div class="footer-section">
+
+      <h3>Services</h3>
+
+      <ul class="footer-links">
+
+        <li><a href="/services/web-development.html">Web Development</a></li>
+
+        <li><a href="/services/ai-automation.html">AI Automation</a></li>
+
+        <li><a href="/services/graphic-design.html">Graphic Design</a></li>
+
+        <li><a href="/services/qr-code.html">Custom QR Codes</a></li>
+
+        <li><a href="/services/dashboard-analytics.html">Dashboard Analytics</a></li>
+
+        <li><a href="/services/cms-integrations.html">CMS Integrations</a></li>
+
+        <li><a href="/services/tech-support.html">Computer & Laptop Repairs</a></li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- COMPANY LINKS -->
+    <div class="footer-section">
+
+      <h3>Company</h3>
+
+      <ul class="footer-links">
+
+        <li><a href="#about">About KL Digital</a></li>
+
+        <li><a href="#portfolio">Our Portfolio</a></li>
+
+        <li><a href="#process">Our Process</a></li>
+
+        <li><a href="#testimonials">Client Feedback</a></li>
+        <li><a href="#faq">Frequently Asked Questions</a></li>
+
+        <li><a href="/demos/index.html">AI Demonstrations</a></li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- CONTACT -->
+    <div class="footer-section">
+
+      <h3>Contact</h3>
+
+      <ul class="footer-links">
+
+        <li>
+          <a href="mailto:kldigital.active@gmail.com">
+            kldigital.active@gmail.com
+          </a>
+        </li>
+
+        <li>
+          <a href="https://wa.me/27658772518">
+            +27 65 877 2518
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact">
+            Polokwane, Limpopo, South Africa
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+
+    <div class="footer-bottom-content">
+
+      <p class="copyright">
+        © <span id="currentYear">2026</span> KL Digital. All rights reserved.
+      </p>
+
+      <div class="trust-badges">
+
+        <span>🔒 Secure Enquiries</span>
+
+        <span>🇿🇦 Proudly South African</span>
+
+        <span>✓ Polokwane Based</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+<button class="scroll-top"
+        onclick="scrollToTop()"
+        aria-label="Scroll to top">
+  ↑
+</button>
+
+
+<!-- JAVASCRIPT -->
+<script>
+// Mobile navigation
+function toggleMenu() {
+  const nav = document.getElementById('mainNav');
+  const menuButton = document.querySelector('.mobile-menu');
+  const isOpen = nav.classList.toggle('active');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+}
+
+// Smooth in-page navigation
+ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (event) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const nav = document.getElementById('mainNav');
+    const menuButton = document.querySelector('.mobile-menu');
+    nav.classList.remove('active');
+    menuButton.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// Header scroll state and back-to-top visibility
+window.addEventListener('scroll', () => {
+  const header = document.getElementById('header');
+  const scrollTop = document.querySelector('.scroll-top');
+  const scrolled = window.scrollY > 100;
+  header.classList.toggle('scrolled', scrolled);
+  scrollTop.classList.toggle('visible', scrolled);
+}, { passive: true });
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// Close mobile navigation when clicking outside it
+ document.addEventListener('click', (event) => {
+  const nav = document.getElementById('mainNav');
+  const menuButton = document.querySelector('.mobile-menu');
+  if (!nav.contains(event.target) && !menuButton.contains(event.target)) {
+    nav.classList.remove('active');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }
+});
+
+// Prepare project enquiry in WhatsApp. The form does not store or submit data to this site.
+const enquiryForm = document.getElementById('klEnquiryForm');
+if (enquiryForm) {
+  enquiryForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (!this.reportValidity()) return;
+    const formData = new FormData(this);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const service = String(formData.get('service') || '').trim();
+    const budget = String(formData.get('budget') || 'Prefer to discuss').trim();
+    const message = String(formData.get('message') || '').trim();
+    const enquiry = [
+      'Hello KL Digital, I would like to discuss a project.', '',
+      'Name: ' + name,
+      'Email: ' + (email || 'Not provided'),
+      'Service: ' + service,
+      'Budget: ' + budget, '',
+      'Project details:', message
+    ].join('\n');
+    const whatsappUrl = 'https://wa.me/27658772518?text=' + encodeURIComponent(enquiry);
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+  });
+}
+
+// Automatic copyright year
+const currentYear = document.getElementById('currentYear');
+if (currentYear) currentYear.textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
