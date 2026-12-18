@@ -1,0 +1,226 @@
+/* ===== KL Digital - homepage dark theme =====
+   Loaded LAST on index.html only. It makes the homepage one consistent
+   dark design. The service and demo pages are not affected. */
+
+:root {
+  --t-bg: #070b16;
+  --t-bg-2: #0c1222;
+  --t-card: #101828;
+  --t-card-2: #141e31;
+  --t-line: rgba(190, 204, 238, .13);
+  --t-text: #f4f6fb;
+  --t-body: #b4bdd0;
+  --t-soft: #8a95ab;
+  --t-cyan: #22d3ee;
+  --t-violet: #a78bfa;
+}
+
+body {
+  background: var(--t-bg);
+  color: var(--t-body);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Background: deep navy with soft colour glows instead of white */
+.bg-gradient {
+  background:
+    radial-gradient(900px 600px at 12% 8%, rgba(34, 211, 238, .13), transparent 60%),
+    radial-gradient(900px 700px at 90% 35%, rgba(167, 139, 250, .12), transparent 60%),
+    radial-gradient(800px 600px at 30% 90%, rgba(34, 211, 238, .07), transparent 60%),
+    var(--t-bg);
+  animation: none;
+}
+.mesh-gradient { opacity: .35; }
+.particle { background: rgba(255, 255, 255, .25) !important; }
+
+/* Header */
+#header {
+  background: rgba(7, 11, 22, .82);
+  border-bottom: 1px solid var(--t-line);
+}
+#header.scrolled { background: rgba(7, 11, 22, .94); }
+.logo-text {
+  background: none;
+  -webkit-text-fill-color: var(--t-text);
+  color: var(--t-text);
+  letter-spacing: .04em;
+}
+#mainNav a { color: #d3d9e8; }
+#mainNav a:hover, #mainNav a:focus-visible { color: #fff; }
+#mainNav a.cta-header, #mainNav a.cta-header:hover { color: #fff; }
+.mobile-menu span { background: var(--t-text); }
+@media (max-width: 900px) {
+  nav#mainNav { background: rgba(10, 15, 30, .98); border-bottom: 1px solid var(--t-line); }
+}
+
+/* Hero */
+.hero-badge {
+  background: rgba(34, 211, 238, .08);
+  border: 1px solid rgba(34, 211, 238, .28);
+  color: var(--t-cyan);
+}
+.hero-content h1 {
+  background: linear-gradient(180deg, #ffffff 0%, #d6dcf0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -.035em;
+  line-height: 1.08;
+}
+.hero-content h1 span {
+  background: linear-gradient(135deg, var(--t-cyan), var(--t-violet));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-content p { color: var(--t-body); line-height: 1.75; }
+.btn-primary { box-shadow: 0 10px 30px rgba(34, 211, 238, .22); color: #06101c; }
+.btn-primary:hover { box-shadow: 0 14px 38px rgba(167, 139, 250, .32); }
+.btn-secondary {
+  background: rgba(255, 255, 255, .04);
+  color: var(--t-text);
+  border: 1px solid rgba(255, 255, 255, .2);
+}
+.btn-secondary:hover { background: rgba(255, 255, 255, .09); color: #fff; }
+.hero-icon {
+  background: var(--t-card);
+  border: 1px solid var(--t-line);
+  box-shadow: none;
+}
+.stat-label, .stat-item p, .stat-item span:not(.stat-number) { color: var(--t-soft); }
+
+/* Headings and section text */
+h1, h2, h3, h4 { color: var(--t-text); }
+.section-header h2, section h2 { color: var(--t-text); }
+.section-description, .section-header p { color: var(--t-body); }
+.section-badge, .section-tag {
+  background: rgba(34, 211, 238, .08);
+  border: 1px solid rgba(34, 211, 238, .25);
+  color: var(--t-cyan);
+}
+section p, section li { color: var(--t-body); }
+section strong { color: var(--t-text); }
+section a:not(.btn):not(.cta-header) { color: var(--t-cyan); }
+
+/* Cards */
+.service-card, .portfolio-item, .testimonial-card, .process-step,
+.kl-work-card, .kl-faq-item, .kl-enquiry, .feature-card {
+  background: var(--t-card);
+  border: 1px solid var(--t-line);
+  box-shadow: none;
+  color: var(--t-body);
+}
+.service-card:hover, .portfolio-item:hover, .testimonial-card:hover,
+.process-step:hover, .kl-work-card:hover {
+  border-color: rgba(34, 211, 238, .35);
+  transform: translateY(-4px);
+}
+.service-card h3, .portfolio-info h3, .process-step h3, .author-info h4,
+.kl-work-card h3, .feature-card h3 { color: var(--t-text); }
+.service-card p, .testimonial-text, .portfolio-info p, .process-step p { color: var(--t-body); }
+.service-card-secondary { background: var(--t-card-2); color: var(--t-body); }
+.step-number { background: var(--t-card-2); border: 1px solid var(--t-line); color: var(--t-cyan); }
+.process-step:hover .step-number { color: #06101c; }
+.author-info p, .author-info span { color: var(--t-soft); }
+
+/* FAQ */
+.kl-faq-item summary { color: var(--t-text); }
+.kl-faq-item p { color: var(--t-body); }
+
+/* Form */
+.kl-field label { color: var(--t-text); }
+.kl-field input, .kl-field select, .kl-field textarea {
+  background: #0a1020;
+  color: var(--t-text);
+  border: 1px solid var(--t-line);
+}
+.kl-field input::placeholder, .kl-field textarea::placeholder { color: var(--t-soft); }
+.kl-field input:focus, .kl-field select:focus, .kl-field textarea:focus {
+  border-color: var(--t-cyan);
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, .16);
+}
+.kl-form-note { color: var(--t-soft); }
+
+/* Call-to-action band */
+.cta-section { background: linear-gradient(135deg, rgba(34,211,238,.10), rgba(167,139,250,.12)); }
+
+/* Footer */
+footer {
+  background: #050810;
+  color: var(--t-soft);
+  border-top: 1px solid var(--t-line);
+}
+.footer-section h3, .footer-logo-text { color: var(--t-text); }
+.footer-section p, .footer-links a, .footer-bottom, .footer-bottom p { color: var(--t-soft); }
+.footer-links a:hover { color: var(--t-cyan); }
+.social-icon { background: var(--t-card); border: 1px solid var(--t-line); color: var(--t-body); }
+.social-icon:hover { color: #06101c; }
+
+/* Section headings (the old rule used a dark gradient that vanished on dark) */
+h2 {
+  background: linear-gradient(180deg, #ffffff 0%, #cfd6ec 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -.03em;
+  line-height: 1.12;
+}
+
+/* Hero heading: scale smoothly so it never wraps awkwardly */
+.hero-content h1 { font-size: clamp(2.3rem, 6.2vw, 4.6rem); }
+.hero-content h1 span { display: block; }
+
+/* Demo banner and About: give them breathing room and a clear structure */
+.demo-banner {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 3.5rem 2rem;
+  text-align: center;
+  border: 1px solid var(--t-line);
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(34,211,238,.07), rgba(167,139,250,.09));
+}
+.demo-banner p { margin-left: auto; margin-right: auto; margin-bottom: 2rem; }
+#about { max-width: 1100px; margin-left: auto; margin-right: auto; padding: 5rem 5%; }
+#about > h2 { text-align: center; margin-bottom: 3rem; }
+#about img { box-shadow: 0 20px 60px rgba(0, 0, 0, .45); }
+#about > div { align-items: center; }
+#about h3 { font-size: 1.6rem; margin-bottom: 1rem; }
+#about li { color: var(--t-body); }
+
+/* ---- Polish pass ---- */
+.hero-content h1 { text-wrap: balance; max-width: 980px; margin-left: auto; margin-right: auto; }
+
+/* "Local / Digital" highlights: side by side instead of stacked */
+.hero-content .stat-item { display: inline-block; margin: 3rem 2.2rem 0; vertical-align: top; }
+.hero-content .stat-number { display: block; font-size: 2.2rem; }
+.hero-content .stat-label { display: block; margin-top: .25rem; }
+.hero-icons { margin-top: 3rem; }
+
+/* Supporting services: 3 cards, centred */
+.services-grid-supporting {
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.tier-label { color: var(--t-cyan); }
+
+/* Contact band */
+.cta-section > p { margin-left: auto; margin-right: auto; text-align: center; }
+.cta-section h2 { text-align: center; }
+.kl-enquiry p, .kl-form-note { color: var(--t-body) !important; }
+.kl-enquiry .btn { margin-bottom: 1rem; }
+
+/* Footer: clean left-aligned columns */
+.footer-content, .footer-section, .footer-brand { text-align: left; }
+.footer-section a { display: block; }
+.footer-brand p { color: var(--t-soft); }
+
+@media (max-width: 800px) {
+  .services-grid-supporting { grid-template-columns: 1fr; }
+  .hero-content .stat-item { display: block; margin: 1.8rem 0 0; }
+}
+.footer-section a { padding-left: 0 !important; margin-left: 0 !important; }
+.footer-section ul { padding-left: 0; list-style: none; }
+.kl-form-note { font-size: .9rem !important; }
