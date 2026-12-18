@@ -38,35 +38,148 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "KL Digital",
-    "url": "https://www.kldigital.co.za",
-    "image": "https://www.kldigital.co.za/og-image.jpg",
+    "url": "https://www.kldigital.co.za/",
     "telephone": "+27658772518",
     "email": "kldigital.active@gmail.com",
-    "description": "Website development, AI automation and digital solutions for businesses in South Africa.",
-    "founder": {
-      "@type": "Person",
-      "name": "Kwena Mokoti"
-    },
+    "description": "Website development, AI automation and practical digital solutions for businesses in South Africa.",
+    "founder": { "@type": "Person", "name": "Kwena Mokoti" },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Polokwane",
       "addressRegion": "Limpopo",
       "addressCountry": "ZA"
     },
-    "areaServed": {
-      "@type": "Country",
-      "name": "South Africa"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/kwenamokoti",
-      "https://wa.me/27658772518"
-    ]
+    "areaServed": { "@type": "Country", "name": "South Africa" },
+    "sameAs": ["https://www.linkedin.com/in/kwenamokoti", "https://wa.me/27658772518"]
   }
   </script>
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="assets/index.css">
+
+
+  <style>
+    :root {
+      --kl-bg: #080b16;
+      --kl-surface: rgba(18, 24, 42, .82);
+      --kl-surface-2: #111a2d;
+      --kl-text: #f4f7ff;
+      --kl-muted: #aab5ca;
+      --kl-accent: #8b9cff;
+      --kl-accent-2: #6ee7d8;
+      --kl-border: rgba(190, 204, 238, .15);
+      --kl-radius: 20px;
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+    body { color: var(--kl-text); }
+    #header {
+      position: sticky; top: 0; z-index: 1000;
+      backdrop-filter: blur(18px);
+      background: rgba(8, 11, 22, .88);
+      border-bottom: 1px solid var(--kl-border);
+    }
+    #mainNav a { transition: color .2s ease, opacity .2s ease; }
+    #mainNav a:hover, #mainNav a:focus-visible { color: var(--kl-accent-2); }
+    section { scroll-margin-top: 100px; }
+    .hero { padding-top: clamp(4rem, 9vw, 8rem); padding-bottom: clamp(4rem, 8vw, 7rem); }
+    .hero h1 { max-width: 900px; line-height: 1.08; letter-spacing: -.045em; }
+    .hero-content > p, .section-description, .demo-banner p, .cta-section > p {
+      color: var(--kl-muted); line-height: 1.8; max-width: 760px;
+    }
+    .btn { border-radius: 999px; transition: transform .2s ease, opacity .2s ease; }
+    .btn:hover { transform: translateY(-2px); }
+    .service-card, .process-step, .testimonial-card, .kl-work-card,
+    .kl-faq-item, .kl-enquiry {
+      border: 1px solid var(--kl-border);
+      border-radius: var(--kl-radius);
+      background: var(--kl-surface);
+      box-shadow: 0 18px 50px rgba(0,0,0,.14);
+    }
+    .service-card, .process-step, .testimonial-card, .kl-work-card { padding: 1.6rem; }
+    .service-card h3, .process-step h3, .kl-work-card h3 { color: var(--kl-text); }
+    .service-card p, .process-step p, .testimonial-text { color: var(--kl-muted); line-height: 1.75; }
+    .portfolio-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem; margin-top: 2rem;
+    }
+    .kl-work-card { display: flex; flex-direction: column; gap: .8rem; min-height: 250px; }
+    .kl-work-card .kl-work-tag {
+      display: inline-flex; width: fit-content; padding: .35rem .7rem;
+      border: 1px solid var(--kl-border); border-radius: 999px;
+      color: var(--kl-accent-2); font-size: .78rem; letter-spacing: .04em;
+    }
+    .kl-work-card p { color: var(--kl-muted); line-height: 1.7; margin: 0; }
+    .kl-work-card a { margin-top: auto; color: var(--kl-accent-2); font-weight: 600; text-decoration: none; }
+    .kl-work-card a:hover { text-decoration: underline; }
+    .kl-faq { max-width: 900px; margin: 0 auto; }
+    .kl-faq-list { display: grid; gap: .85rem; margin-top: 2rem; }
+    .kl-faq-item { padding: 1.15rem 1.3rem; }
+    .kl-faq-item summary { cursor: pointer; font-weight: 650; color: var(--kl-text); }
+    .kl-faq-item p { color: var(--kl-muted); line-height: 1.75; margin: .8rem 0 .1rem; }
+    .kl-enquiry {
+      max-width: 850px; margin: 2.2rem auto 0; padding: clamp(1.2rem, 3vw, 2rem);
+      text-align: left;
+    }
+    .kl-enquiry h3 { margin-top: 0; }
+    .kl-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .kl-field { display: grid; gap: .45rem; margin-bottom: 1rem; }
+    .kl-field label { color: var(--kl-text); font-size: .92rem; font-weight: 600; }
+    .kl-field input, .kl-field select, .kl-field textarea {
+      width: 100%; box-sizing: border-box; padding: .9rem 1rem;
+      color: var(--kl-text); background: rgba(5, 9, 20, .72);
+      border: 1px solid var(--kl-border); border-radius: 12px;
+      font: inherit; outline: none;
+    }
+    .kl-field input:focus, .kl-field select:focus, .kl-field textarea:focus {
+      border-color: var(--kl-accent); box-shadow: 0 0 0 3px rgba(139,156,255,.15);
+    }
+    .kl-field textarea { min-height: 125px; resize: vertical; }
+    .kl-form-note { color: var(--kl-muted); font-size: .86rem; line-height: 1.6; }
+    .kl-enquiry button { border: 0; cursor: pointer; font: inherit; }
+    .kl-enquiry button:focus-visible, a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--kl-accent-2); outline-offset: 3px;
+    }
+    footer { border-top: 1px solid var(--kl-border); }
+    @media (max-width: 850px) {
+      .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      #about > div { grid-template-columns: 1fr !important; }
+    }
+    @media (max-width: 600px) {
+      .portfolio-grid, .kl-form-grid { grid-template-columns: 1fr; }
+      .hero { padding-left: 1rem; padding-right: 1rem; }
+      .kl-work-card { min-height: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+
+    /* Minimal refinement layer: retain the existing layout and functionality. */
+    :root {
+      --kl-bg: #090d18;
+      --kl-surface: #101827;
+      --kl-surface-2: #131e30;
+      --kl-text: #f5f7fb;
+      --kl-muted: #aab4c4;
+      --kl-accent: #9aa9ff;
+      --kl-accent-2: #77dfd0;
+      --kl-border: rgba(190, 204, 238, .13);
+      --kl-radius: 16px;
+    }
+    .particles, .mesh-gradient { opacity: .22; }
+    .service-card, .process-step, .testimonial-card, .kl-work-card,
+    .kl-faq-item, .kl-enquiry { box-shadow: none; }
+    .service-card, .process-step, .testimonial-card, .kl-work-card,
+    .kl-faq-item, .kl-enquiry { border-radius: 16px; }
+    .section-header h2, #about > h2 { letter-spacing: -.025em; }
+    .btn { box-shadow: none; }
+    .mobile-menu { cursor: pointer; }
+    .footer-links a, #mainNav a { text-underline-offset: 4px; }
+    @media (max-width: 600px) {
+      #mainNav { max-height: calc(100vh - 80px); overflow-y: auto; }
+    }
+  </style>
 
 </head>
 
@@ -103,14 +216,15 @@
     <a href="#portfolio">Portfolio</a>
     <a href="#process">Our Process</a>
     <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact" class="cta-header">Let's Talk</a>
   </nav>
 
-  <div class="mobile-menu" onclick="toggleMenu()">
+  <button class="mobile-menu" type="button" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-controls="mainNav" aria-expanded="false">
     <span></span>
     <span></span>
     <span></span>
-  </div>
+  </button>
 
 </header>
 
@@ -451,6 +565,25 @@
   </div>
 
   <div class="portfolio-grid">
+
+    <article class="kl-work-card">
+      <span class="kl-work-tag">Website concept</span>
+      <h3>Business Websites</h3>
+      <p>A responsive website concept showing how a small business can present its services, build trust and make it easier for customers to enquire.</p>
+      <a href="/services/web-development.html">Explore web development →</a>
+    </article>
+    <article class="kl-work-card">
+      <span class="kl-work-tag">Interactive demonstration</span>
+      <h3>AI Experiences</h3>
+      <p>Explore interactive demonstrations that explain how AI assistants and automation could support common business tasks.</p>
+      <a href="/demos/index.html">View AI demonstrations →</a>
+    </article>
+    <article class="kl-work-card">
+      <span class="kl-work-tag">Digital utility</span>
+      <h3>QR & Customer Access</h3>
+      <p>A practical example of connecting printed materials to useful digital destinations such as menus, contact details and websites.</p>
+      <a href="/services/qr-code.html">Explore QR solutions →</a>
+    </article>
   </div>
 
   <div style="text-align: center; margin-top: 3rem;">
@@ -615,6 +748,36 @@
 </section>
 
 
+
+<!-- FREQUENTLY ASKED QUESTIONS -->
+<section id="faq">
+  <div class="kl-faq">
+    <div class="section-header">
+      <div class="section-badge"><span>?</span> Frequently Asked Questions</div>
+      <h2>Questions Before We Start?</h2>
+      <p class="section-description">A few useful details about working with KL Digital.</p>
+    </div>
+    <div class="kl-faq-list">
+      <details class="kl-faq-item">
+        <summary>Do you only work with businesses in Polokwane?</summary>
+        <p>KL Digital is based in Polokwane, Limpopo, and can discuss suitable projects with businesses elsewhere in South Africa.</p>
+      </details>
+      <details class="kl-faq-item">
+        <summary>How much does a website or digital project cost?</summary>
+        <p>Pricing depends on the work required. Share your goals and requirements and we can discuss the scope and provide a quote before work begins.</p>
+      </details>
+      <details class="kl-faq-item">
+        <summary>Can you help if I am not sure what my business needs?</summary>
+        <p>Yes. Describe the challenge you are trying to solve. We can discuss practical options and whether a website, automation or another digital service is appropriate.</p>
+      </details>
+      <details class="kl-faq-item">
+        <summary>How do I get started?</summary>
+        <p>Use the enquiry form below or contact KL Digital directly on WhatsApp or email. Include a short description of your project so we can understand what you need.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT / CALL TO ACTION -->
 <section>
 
@@ -651,6 +814,53 @@
       </a>
 
     </div>
+
+
+    <form class="kl-enquiry" id="klEnquiryForm">
+      <h3>Tell Us About Your Project</h3>
+      <p class="kl-form-note">Complete this short form and WhatsApp will open with your message ready to send. Your details are not submitted to or stored by this website.</p>
+      <div class="kl-form-grid">
+        <div class="kl-field">
+          <label for="klName">Your name *</label>
+          <input id="klName" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name">
+        </div>
+        <div class="kl-field">
+          <label for="klEmail">Email address</label>
+          <input id="klEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com">
+        </div>
+      </div>
+      <div class="kl-form-grid">
+        <div class="kl-field">
+          <label for="klService">What do you need help with? *</label>
+          <select id="klService" name="service" required>
+            <option value="">Choose a service</option>
+            <option>Website development</option>
+            <option>AI and digital automation</option>
+            <option>Dashboard analytics</option>
+            <option>Custom QR codes</option>
+            <option>Graphic design</option>
+            <option>Computer and laptop support</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="kl-field">
+          <label for="klBudget">Estimated budget (optional)</label>
+          <select id="klBudget" name="budget">
+            <option value="">Prefer to discuss</option>
+            <option>Under R1,000</option>
+            <option>R1,000 – R3,000</option>
+            <option>R3,000 – R7,000</option>
+            <option>R7,000+</option>
+          </select>
+        </div>
+      </div>
+      <div class="kl-field">
+        <label for="klMessage">Briefly describe your project *</label>
+        <textarea id="klMessage" name="message" required maxlength="1500" placeholder="What would you like to build or improve?"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit"><span>Continue to WhatsApp →</span></button>
+      <p class="kl-form-note">Please do not include passwords, banking details or other sensitive information.</p>
+    </form>
 
   </div>
 
@@ -744,6 +954,7 @@
         <li><a href="#process">Our Process</a></li>
 
         <li><a href="#testimonials">Client Feedback</a></li>
+        <li><a href="#faq">Frequently Asked Questions</a></li>
 
         <li><a href="/demos/index.html">AI Demonstrations</a></li>
 
@@ -795,7 +1006,7 @@
 
       <div class="trust-badges">
 
-        <span>🔒 SSL Secured</span>
+        <span>🔒 Secure Enquiries</span>
 
         <span>🇿🇦 Proudly South African</span>
 
@@ -820,89 +1031,79 @@
 
 <!-- JAVASCRIPT -->
 <script>
-
-// Mobile Navigation
+// Mobile navigation
 function toggleMenu() {
-  document.getElementById('mainNav').classList.toggle('active');
+  const nav = document.getElementById('mainNav');
+  const menuButton = document.querySelector('.mobile-menu');
+  const isOpen = nav.classList.toggle('active');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
 }
 
-
-// Smooth Scrolling
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-
-  anchor.addEventListener('click', function(e) {
-
-    e.preventDefault();
-
+// Smooth in-page navigation
+ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (event) {
     const target = document.querySelector(this.getAttribute('href'));
-
-    if (target) {
-
-      target.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-
-      document.getElementById('mainNav').classList.remove('active');
-
-    }
-
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const nav = document.getElementById('mainNav');
+    const menuButton = document.querySelector('.mobile-menu');
+    nav.classList.remove('active');
+    menuButton.setAttribute('aria-expanded', 'false');
   });
-
 });
 
-
-// Header Scroll Effect
+// Header scroll state and back-to-top visibility
 window.addEventListener('scroll', () => {
-
   const header = document.getElementById('header');
   const scrollTop = document.querySelector('.scroll-top');
+  const scrolled = window.scrollY > 100;
+  header.classList.toggle('scrolled', scrolled);
+  scrollTop.classList.toggle('visible', scrolled);
+}, { passive: true });
 
-  if (window.scrollY > 100) {
-
-    header.classList.add('scrolled');
-    scrollTop.classList.add('visible');
-
-  } else {
-
-    header.classList.remove('scrolled');
-    scrollTop.classList.remove('visible');
-
-  }
-
-});
-
-
-// Scroll To Top
 function scrollToTop() {
-
-  window.scrollTo({
-    top: 0,
-    behavior: 'smooth'
-  });
-
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-
-// Close Mobile Menu When Clicking Outside
-document.addEventListener('click', (e) => {
-
+// Close mobile navigation when clicking outside it
+ document.addEventListener('click', (event) => {
   const nav = document.getElementById('mainNav');
-  const menuBtn = document.querySelector('.mobile-menu');
-
-  if (!nav.contains(e.target) && !menuBtn.contains(e.target)) {
-
+  const menuButton = document.querySelector('.mobile-menu');
+  if (!nav.contains(event.target) && !menuButton.contains(event.target)) {
     nav.classList.remove('active');
-
+    menuButton.setAttribute('aria-expanded', 'false');
   }
-
 });
 
+// Prepare project enquiry in WhatsApp. The form does not store or submit data to this site.
+const enquiryForm = document.getElementById('klEnquiryForm');
+if (enquiryForm) {
+  enquiryForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (!this.reportValidity()) return;
+    const formData = new FormData(this);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const service = String(formData.get('service') || '').trim();
+    const budget = String(formData.get('budget') || 'Prefer to discuss').trim();
+    const message = String(formData.get('message') || '').trim();
+    const enquiry = [
+      'Hello KL Digital, I would like to discuss a project.', '',
+      'Name: ' + name,
+      'Email: ' + (email || 'Not provided'),
+      'Service: ' + service,
+      'Budget: ' + budget, '',
+      'Project details:', message
+    ].join('\n');
+    const whatsappUrl = 'https://wa.me/27658772518?text=' + encodeURIComponent(enquiry);
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+  });
+}
 
-// Automatic Copyright Year
-document.getElementById('currentYear').textContent =
-  new Date().getFullYear();
-
+// Automatic copyright year
+const currentYear = document.getElementById('currentYear');
+if (currentYear) currentYear.textContent = new Date().getFullYear();
 </script>
 
 </body>
