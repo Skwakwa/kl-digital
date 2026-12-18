@@ -21,11 +21,11 @@ os.chdir(ROOT)
 
 # ---- Settings you can edit -------------------------------------------------
 # Pages that don't need to be in sitemap.xml (private or verification pages).
-NOT_IN_SITEMAP = {"dashboard.html"}
+NOT_IN_SITEMAP = set()
 # Pages that don't need a <title>/meta description (verification files).
 NO_SEO_NEEDED_PREFIX = ("google",)
 # Known broken links to ignore for now: (page, link). Remove when fixed.
-IGNORE_LINKS = {("dashboard.html", "account.html")}
+IGNORE_LINKS = set()
 # Images bigger than this (in KB) get a warning.
 IMAGE_WARN_KB = 250
 # -----------------------------------------------------------------------------
@@ -69,6 +69,8 @@ for page in pages:
             if clean.startswith("/")
             else os.path.normpath(os.path.join(os.path.dirname(page), clean))
         )
+        if target == "":
+            target = "index.html"
         if os.path.isdir(target):
             target = os.path.join(target, "index.html")
         if not os.path.exists(target):
